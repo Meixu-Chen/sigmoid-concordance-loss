@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Sigmoid Concordance Loss (SCL)"
+authors:
+  - family-names: Chen
+    given-names: Meixu
+  - family-names: Wang
+    given-names: Kai
+  - family-names: Wang
+    given-names: Jing
+preferred-citation:
+  type: article
+  title: "Value-Monotonicity Matters: A Concordance Loss for Deep Survival Prediction"
+  authors:
+    - family-names: Chen
+      given-names: Meixu
+    - family-names: Wang
+      given-names: Kai
+    - family-names: Wang
+      given-names: Jing
+  year: 2026
+  notes: "arXiv:XXXX.XXXXX (add the identifier once the preprint is posted)"
+license: MIT
