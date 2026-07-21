@@ -16,7 +16,7 @@ trusted as a cheap proxy for the metric.
 This repository accompanies:
 
 > M. Chen, K. Wang, J. Wang. *Value-Monotonicity Matters: A Concordance Loss for
-> Deep Survival Prediction*, 2026. arXiv:2607.16802&nbsp;*(add the arXiv link once the preprint is posted)*
+> Deep Survival Prediction*, 2026. [arXiv:2607.16802](https://arxiv.org/abs/2607.16802)
 
 ## Install
 
